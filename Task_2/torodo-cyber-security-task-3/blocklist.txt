@@ -1,0 +1,13 @@
+# Ghatpath Coach Lines - DNS Threat Hunt Blocklist (16-22 Nov 2026)
+# H1 Beaconing C2
+cdn-mirror-sync.example
+# H2 DGA resolved domains
+bzd4oepvbncride.example
+vxecauqwrzert.example
+ijskfrgluefp.example
+# H3 DNS Tunnelling exfiltration
+cloudsync-backup.example
+# H4 Initial access / look-alike / download domains
+ghatpaht-refunds.example
+quickfile-share.example
+invoice-viewer-pro.example
