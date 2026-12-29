@@ -1,0 +1,30 @@
+{
+  "plan_date": "2026-12-01",
+  "apps": 6,
+  "components_total": 301,
+  "unversioned_components": [
+    "booking-web:pol-cache",
+    "ops-dashboard:mor-uuid"
+  ],
+  "advisories_loaded": 198,
+  "withdrawn_skipped": 13,
+  "findings_total": 101,
+  "by_priority": {
+    "P1": 24,
+    "P2": 30,
+    "P3": 28,
+    "P4": 19
+  },
+  "not_affected_by_vex": 0,
+  "invalid_vex_statements": 0,
+  "overdue": 8,
+  "tickets_to_close": 3,
+  "by_app": {
+    "booking-web": 24,
+    "booking-api": 14,
+    "payments-adapter": 14,
+    "kiosk-firmware": 20,
+    "depot-sync": 17,
+    "ops-dashboard": 12
+  }
+}
