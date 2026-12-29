@@ -1,0 +1,209 @@
+account,kind,department,has_smartphone,uses_shared_computer,sign_in_today,language
+GCL001,person,Call centre,yes,no,password,Marathi
+GCL002,person,Call centre,yes,no,password,Kannada
+GCL003,person,Call centre,yes,no,password+sms,Kannada
+GCL004,person,Call centre,yes,no,password+sms,Kannada
+GCL005,person,Call centre,yes,no,password+sms,English
+GCL006,person,Call centre,yes,no,password+sms,Kannada
+GCL007,person,Call centre,yes,no,password,Hindi
+GCL008,person,Call centre,yes,no,password+sms,Hindi
+GCL009,person,Call centre,yes,no,password+sms,Hindi
+GCL010,person,Call centre,yes,no,password+sms,Marathi
+GCL011,person,Call centre,yes,no,password+sms,Kannada
+GCL012,person,Call centre,yes,no,password,Hindi
+GCL013,person,Call centre,yes,no,password,Marathi
+GCL014,person,Call centre,yes,no,password,Marathi
+GCL015,person,Call centre,yes,no,password,Hindi
+GCL016,person,Call centre,yes,no,password+app,Marathi
+GCL017,person,Call centre,yes,no,password,Marathi
+GCL018,person,Call centre,yes,no,password,Hindi
+GCL019,person,Call centre,yes,no,password+app,Hindi
+GCL020,person,Call centre,yes,no,password+app,Kannada
+GCL021,person,Call centre,yes,no,password,Hindi
+GCL022,person,Call centre,yes,no,password,Hindi
+GCL023,person,Call centre,yes,no,password+app,Kannada
+GCL024,person,Call centre,yes,no,password+sms,English
+GCL025,person,Call centre,yes,no,password,Hindi
+GCL026,person,Call centre,yes,no,password+sms,Kannada
+GCL027,person,Call centre,yes,no,password,English
+GCL028,person,Call centre,yes,no,password+sms,Marathi
+GCL029,person,Call centre,yes,no,password+sms,English
+GCL030,person,Call centre,yes,no,password,Kannada
+GCL031,person,Call centre,no,no,password,Marathi
+GCL032,person,Call centre,yes,no,password,Kannada
+GCL033,person,Call centre,yes,no,password,Hindi
+GCL034,person,Call centre,yes,no,password+sms,Marathi
+GCL035,person,Call centre,yes,no,password+app,English
+GCL036,person,Call centre,yes,no,password,Marathi
+GCL037,person,Call centre,yes,no,password,English
+GCL038,person,Call centre,yes,no,password+app,Hindi
+GCL039,person,Call centre,yes,no,password,Marathi
+GCL040,person,Call centre,yes,no,password,Marathi
+GCL041,person,Call centre,yes,no,password,English
+GCL042,person,Call centre,yes,no,password,Kannada
+GCL043,person,Call centre,yes,no,password+sms,Marathi
+GCL044,person,Call centre,yes,no,password,Kannada
+GCL045,person,Call centre,yes,no,password,English
+GCL046,person,Call centre,yes,no,password+sms,English
+GCL047,person,Call centre,no,no,password+sms,Kannada
+GCL048,person,Call centre,yes,no,password,Hindi
+GCL049,person,Call centre,yes,no,password,Marathi
+GCL050,person,Call centre,yes,no,password+sms,English
+GCL051,person,Call centre,yes,no,password+sms,English
+GCL052,person,Call centre,yes,no,password,English
+GCL053,person,Call centre,yes,no,passkey,English
+GCL054,person,Call centre,yes,no,password,Marathi
+GCL055,person,Call centre,yes,no,password,Kannada
+GCL056,person,Call centre,yes,no,password+sms,Hindi
+GCL057,person,Call centre,yes,no,password+sms,Marathi
+GCL058,person,Call centre,yes,no,password+sms,Kannada
+GCL059,person,Call centre,yes,no,password+sms,Marathi
+GCL060,person,Call centre,yes,no,password,English
+GCL061,person,Call centre,yes,no,password,Hindi
+GCL062,person,Call centre,yes,no,password+sms,Marathi
+GCL063,person,Call centre,yes,no,password,Kannada
+GCL064,person,Call centre,yes,no,password,English
+GCL065,person,Depots,no,yes,password,English
+GCL066,person,Depots,no,no,password+sms,English
+GCL067,person,Depots,no,no,password,Kannada
+GCL068,person,Depots,yes,yes,passkey,Hindi
+GCL069,person,Depots,yes,no,password+sms,Marathi
+GCL070,person,Depots,no,no,password+sms,Marathi
+GCL071,person,Depots,yes,no,password,Hindi
+GCL072,person,Depots,yes,yes,password+sms,Kannada
+GCL073,person,Depots,yes,no,password,Hindi
+GCL074,person,Depots,yes,no,password+sms,Hindi
+GCL075,person,Depots,no,yes,password,Kannada
+GCL076,person,Depots,no,yes,password+sms,Marathi
+GCL077,person,Depots,yes,no,password,Hindi
+GCL078,person,Depots,yes,yes,password,Kannada
+GCL079,person,Depots,yes,no,password+sms,English
+GCL080,person,Depots,no,yes,password,Marathi
+GCL081,person,Depots,yes,no,password+sms,Marathi
+GCL082,person,Depots,yes,no,password+sms,Marathi
+GCL083,person,Depots,yes,yes,password+app,Marathi
+GCL084,person,Depots,no,no,password,Marathi
+GCL085,person,Depots,yes,no,password+sms,Marathi
+GCL086,person,Depots,yes,no,password,Kannada
+GCL087,person,Depots,yes,yes,password,Marathi
+GCL088,person,Depots,no,yes,password+sms,Kannada
+GCL089,person,Depots,yes,no,password+sms,Hindi
+GCL090,person,Depots,no,no,password,Hindi
+GCL091,person,Depots,no,no,password+sms,Kannada
+GCL092,person,Depots,yes,yes,password,English
+GCL093,person,Depots,yes,no,password,English
+GCL094,person,Depots,yes,yes,password+sms,Hindi
+GCL095,person,Depots,no,yes,password,English
+GCL096,person,Depots,yes,yes,password,Marathi
+GCL097,person,Depots,yes,yes,password,Kannada
+GCL098,person,Depots,no,yes,password,Kannada
+GCL099,person,Depots,no,no,password,English
+GCL100,person,Depots,yes,yes,password+app,Hindi
+GCL101,person,Depots,yes,no,password+sms,English
+GCL102,person,Depots,yes,yes,password+sms,English
+GCL103,person,Depots,no,no,password,Kannada
+GCL104,person,Depots,yes,yes,password+sms,Marathi
+GCL105,person,Depots,yes,yes,password+app,English
+GCL106,person,Depots,yes,no,password,Kannada
+GCL107,person,Depots,no,yes,password+sms,Marathi
+GCL108,person,Depots,yes,no,password+app,Marathi
+GCL109,person,Depots,yes,no,password,Marathi
+GCL110,person,Depots,yes,yes,password+sms,Marathi
+GCL111,person,Depots,no,no,password+sms,Kannada
+GCL112,person,Depots,no,no,password,Hindi
+GCL113,person,Depots,yes,no,password,Hindi
+GCL114,person,Depots,yes,yes,password,Kannada
+GCL115,person,Depots,yes,yes,password+sms,Kannada
+GCL116,person,Depots,yes,no,password+sms,Marathi
+GCL117,person,Depots,yes,no,password+app,Marathi
+GCL118,person,Depots,yes,yes,password+sms,Hindi
+GCL119,person,Depots,yes,yes,password,English
+GCL120,person,Depots,yes,no,password,English
+GCL121,person,Depots,yes,yes,password+sms,Kannada
+GCL122,person,Depots,yes,no,password,Hindi
+GCL123,person,Depots,yes,yes,password+sms,English
+GCL124,person,Depots,no,yes,password,Hindi
+GCL125,person,Depots,yes,no,password,Hindi
+GCL126,person,Depots,yes,yes,passkey,Kannada
+GCL127,person,Depots,yes,no,password+sms,Kannada
+GCL128,person,Depots,yes,yes,password+sms,English
+GCL129,person,Depots,yes,yes,password,English
+GCL130,person,Depots,yes,no,password,English
+GCL131,person,Depots,yes,yes,password+sms,Marathi
+GCL132,person,Depots,no,no,password,Hindi
+GCL133,person,Depots,no,yes,password+sms,English
+GCL134,person,Depots,no,no,password+sms,English
+GCL135,person,Depots,yes,yes,password,Marathi
+GCL136,person,Depots,yes,yes,password,English
+GCL137,person,Depots,yes,no,password+sms,English
+GCL138,person,Depots,yes,no,password,Hindi
+GCL139,person,Depots,no,yes,password+sms,Marathi
+GCL140,person,Depots,yes,yes,password,Kannada
+GCL141,person,Depots,no,yes,password+sms,English
+GCL142,person,Depots,yes,no,password+app,Hindi
+GCL143,person,Finance,yes,no,password+app,Kannada
+GCL144,person,Finance,yes,no,password+app,Marathi
+GCL145,person,Finance,yes,no,passkey,Hindi
+GCL146,person,Finance,yes,no,password+app,Hindi
+GCL147,person,Finance,yes,no,password+app,Hindi
+GCL148,person,Finance,yes,no,password+app,Hindi
+GCL149,person,Finance,yes,no,password+app,Marathi
+GCL150,person,Finance,yes,no,password+app,Kannada
+GCL151,person,Finance,yes,no,password+sms,Marathi
+GCL152,person,Finance,yes,no,password+app,Kannada
+GCL153,person,Finance,no,no,password+sms,Marathi
+GCL154,person,Finance,yes,no,password+app,Kannada
+GCL155,person,Finance,yes,no,password+app,Hindi
+GCL156,person,Finance,yes,no,passkey,Hindi
+GCL157,person,Head office,yes,no,password,Marathi
+GCL158,person,Head office,no,no,password+sms,English
+GCL159,person,Head office,yes,no,passkey,Kannada
+GCL160,person,Head office,no,no,password,Marathi
+GCL161,person,Head office,yes,no,password+sms,Hindi
+GCL162,person,Head office,yes,no,password,Kannada
+GCL163,person,Head office,yes,no,password,Hindi
+GCL164,person,Head office,yes,no,password,Marathi
+GCL165,person,Head office,yes,no,password,English
+GCL166,person,Head office,yes,no,password+sms,Marathi
+GCL167,person,Head office,yes,no,password,Hindi
+GCL168,person,Head office,yes,no,password,Marathi
+GCL169,person,Head office,yes,no,password+sms,Marathi
+GCL170,person,Head office,yes,no,password+sms,Marathi
+GCL171,person,Head office,yes,no,password+sms,Marathi
+GCL172,person,Head office,yes,no,password,Hindi
+GCL173,person,Head office,yes,no,password,Hindi
+GCL174,person,Head office,yes,no,password,Hindi
+GCL175,person,Head office,yes,no,password,Marathi
+GCL176,person,Head office,yes,no,password+sms,English
+GCL177,person,Head office,yes,no,password,English
+GCL178,person,Head office,no,no,password+sms,English
+GCL179,person,Head office,yes,no,password,English
+GCL180,person,Head office,no,no,password,Hindi
+GCL181,person,Head office,yes,no,password,English
+GCL182,person,Head office,no,no,password+sms,Hindi
+GCL183,person,Head office,yes,no,password,Kannada
+GCL184,person,Head office,yes,no,password,Marathi
+GCL185,person,Head office,yes,no,password,Marathi
+GCL186,person,Head office,no,no,password,Marathi
+GCL187,person,Head office,yes,no,password+sms,English
+GCL188,person,Head office,yes,no,password+sms,Hindi
+GCL189,person,Head office,yes,no,password,English
+GCL190,person,Head office,yes,no,password,Kannada
+GCL191,person,Head office,yes,no,password,English
+GCL192,person,Head office,yes,no,password,Hindi
+GCL193,person,Head office,yes,no,password,English
+GCL194,person,Head office,yes,no,password,English
+GCL195,person,Head office,yes,no,password+app,English
+GCL196,person,Head office,yes,no,password,Marathi
+GCL197,person,IT,yes,no,password+app,Kannada
+GCL198,person,IT,yes,no,password+app,Kannada
+GCL199,person,IT,yes,no,password+app,Kannada
+GCL200,person,IT,no,no,password+sms,Kannada
+GCL201,person,IT,yes,no,password+app,Hindi
+GCL202,person,IT,yes,no,password+app,Marathi
+GCL203,person,IT,yes,no,password+app,English
+GCL204,person,IT,yes,no,passkey,Marathi
+svc-backup,service,IT,,,password,
+svc-sms,service,IT,,,password,
+svc-scanner,service,IT,,,password,
+emergency-admin,emergency,IT,,,password,
